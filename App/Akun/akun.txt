@@ -1,0 +1,4 @@
+admin admin123 ADMIN Ahlan_Admin
+kasir1 kasir123 KASIR Sofwan_Kasir
+kasir2 kasir123 KASIR Rachma_Kasir
+kasir3 kasir123 KASIR Zhafif_Kasir
