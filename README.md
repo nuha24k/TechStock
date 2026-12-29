@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/logo.png" alt="TechStock logo" width="200">
+  <img src="Assets/logo.png" alt="TechStock logo" width="150">
 </p>
 
 <h1 align="center">TechStock</h1>
